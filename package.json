@@ -1,0 +1,13 @@
+{
+  "name": "agendamento-clinica-monolito",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trabalho pratico: monolito modular para agendamento em clinica",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/main.ts"
+  }
+}
