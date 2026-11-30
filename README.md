@@ -109,6 +109,3 @@ Notificacoes e o melhor candidato porque pode evoluir para envio de SMS, e-mail 
 
 E um **esqueleto funcional didatico**, sem login, cadastro via API, pagamento ou integracao real com mensagens. Isso e intencional: o trabalho avalia a organizacao monolitica e nao regras completas de negocio.
 
-## Apresentacao em 5 minutos
-
-Veja `docs/roteiro-apresentacao.md`.
