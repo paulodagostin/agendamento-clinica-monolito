@@ -9,5 +9,8 @@
   },
   "scripts": {
     "start": "node --experimental-strip-types src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
   }
 }
